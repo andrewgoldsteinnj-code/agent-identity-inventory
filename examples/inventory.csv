@@ -1,0 +1,12 @@
+identity,agent,kind,owner,environment,findings
+sa-support-bot,support-bot,service_account,platform-team@corp.example,prod,
+sa-billing-agent,billing-agent,service_account,finance-ops@corp.example,prod,
+key-research-agent,research-agent,api_key,,prod,AII-001 AII-002 AII-008
+key-report-agent,report-agent,api_key,analytics@corp.example,prod,AII-004 AII-005 AII-008
+key-report-agent-2,summary-agent,api_key,analytics@corp.example,dev,AII-004 AII-008
+pat-triage-bot,triage-bot,user_token,a.person@corp.example,prod,AII-006
+sa-old-importer,importer-agent,service_account,data-team@corp.example,prod,AII-003 AII-008
+oauth-calendar-agent,calendar-agent,oauth_app,it-team@corp.example,prod,AII-007 AII-008
+sa-admin-runner,runner-agent,service_account,platform-team@corp.example,prod,AII-005
+key-unused-pilot,pilot-agent,api_key,platform-team@corp.example,dev,AII-009
+mi-docs-agent,docs-agent,managed_identity,docs-team@corp.example,prod,
