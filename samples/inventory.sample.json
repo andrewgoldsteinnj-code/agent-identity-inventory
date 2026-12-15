@@ -1,0 +1,162 @@
+{
+ "note": "Fictional sample data. Fingerprints are made-up labels, not hashes of real credentials.",
+ "identities": [
+  {
+   "id": "sa-support-bot",
+   "agent": "support-bot",
+   "kind": "service_account",
+   "owner": "platform-team@corp.example",
+   "environment": "prod",
+   "created": "2026-09-01",
+   "last_used": "2026-12-14",
+   "expires": "2027-03-01",
+   "scopes": [
+    "tickets:read",
+    "kb:read"
+   ],
+   "fingerprint": "fp-aa01"
+  },
+  {
+   "id": "sa-billing-agent",
+   "agent": "billing-agent",
+   "kind": "service_account",
+   "owner": "finance-ops@corp.example",
+   "environment": "prod",
+   "created": "2026-08-10",
+   "last_used": "2026-12-13",
+   "expires": "2027-02-10",
+   "scopes": [
+    "invoices:read",
+    "invoices:write"
+   ],
+   "fingerprint": "fp-bb02"
+  },
+  {
+   "id": "key-research-agent",
+   "agent": "research-agent",
+   "kind": "api_key",
+   "owner": null,
+   "environment": "prod",
+   "created": "2025-11-01",
+   "last_used": "2026-12-10",
+   "expires": null,
+   "scopes": [
+    "search:read"
+   ],
+   "fingerprint": "fp-cc03"
+  },
+  {
+   "id": "key-report-agent",
+   "agent": "report-agent",
+   "kind": "api_key",
+   "owner": "analytics@corp.example",
+   "environment": "prod",
+   "created": "2026-02-01",
+   "last_used": "2026-12-12",
+   "expires": "2027-02-01",
+   "scopes": [
+    "warehouse:*"
+   ],
+   "fingerprint": "fp-dd04"
+  },
+  {
+   "id": "key-report-agent-2",
+   "agent": "summary-agent",
+   "kind": "api_key",
+   "owner": "analytics@corp.example",
+   "environment": "dev",
+   "created": "2026-03-01",
+   "last_used": "2026-12-01",
+   "expires": "2027-03-01",
+   "scopes": [
+    "warehouse:read"
+   ],
+   "fingerprint": "fp-dd04"
+  },
+  {
+   "id": "pat-triage-bot",
+   "agent": "triage-bot",
+   "kind": "user_token",
+   "owner": "a.person@corp.example",
+   "environment": "prod",
+   "created": "2026-10-01",
+   "last_used": "2026-12-14",
+   "expires": "2027-01-01",
+   "scopes": [
+    "repo:read",
+    "issues:write"
+   ],
+   "fingerprint": "fp-ee05"
+  },
+  {
+   "id": "sa-old-importer",
+   "agent": "importer-agent",
+   "kind": "service_account",
+   "owner": "data-team@corp.example",
+   "environment": "prod",
+   "created": "2026-01-05",
+   "last_used": "2026-09-20",
+   "expires": "2026-12-31",
+   "scopes": [
+    "files:read"
+   ],
+   "fingerprint": "fp-ff06"
+  },
+  {
+   "id": "oauth-calendar-agent",
+   "agent": "calendar-agent",
+   "kind": "oauth_app",
+   "owner": "it-team@corp.example",
+   "environment": "prod",
+   "created": "2026-06-01",
+   "last_used": "2026-12-14",
+   "expires": "2026-11-30",
+   "scopes": [
+    "calendar:read"
+   ],
+   "fingerprint": "fp-gg07"
+  },
+  {
+   "id": "sa-admin-runner",
+   "agent": "runner-agent",
+   "kind": "service_account",
+   "owner": "platform-team@corp.example",
+   "environment": "prod",
+   "created": "2026-11-01",
+   "last_used": "2026-12-14",
+   "expires": "2027-05-01",
+   "scopes": [
+    "admin"
+   ],
+   "fingerprint": "fp-hh08"
+  },
+  {
+   "id": "key-unused-pilot",
+   "agent": "pilot-agent",
+   "kind": "api_key",
+   "owner": "platform-team@corp.example",
+   "environment": "dev",
+   "created": "2026-09-15",
+   "last_used": null,
+   "expires": "2027-03-15",
+   "scopes": [
+    "search:read"
+   ],
+   "fingerprint": "fp-ii09"
+  },
+  {
+   "id": "mi-docs-agent",
+   "agent": "docs-agent",
+   "kind": "managed_identity",
+   "owner": "docs-team@corp.example",
+   "environment": "prod",
+   "created": "2026-12-01",
+   "last_used": "2026-12-14",
+   "expires": "2027-06-01",
+   "scopes": [
+    "docs:read"
+   ],
+   "fingerprint": "fp-jj10"
+  }
+ ]
+}
