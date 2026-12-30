@@ -37,4 +37,4 @@ Findings sort critical first. The sample has 11 identities. 8 have findings, 3 a
 - **No risk scoring across identities.** It does not weigh what an agent can reach, only what its credential looks like.
 - **Dates are trusted as given.** A wrong `last_used` gives wrong findings.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.

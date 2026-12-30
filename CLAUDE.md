@@ -10,7 +10,7 @@ Read DECISIONS.md before starting work. Log finished work in PROGRESS.md.
 - Every rule needs a test that fires, an edge test that does not, and a row in the README. The sample must trigger every rule.
 - `examples/` are generated. After changing rules or the sample, regenerate them; a test checks they are current.
 - Plain writing: no em dashes, no filler. A test checks the em dash rule.
-- The README says it was built with Claude Code and reviewed by Andrew Goldstein, and lists known limits.
+- The README says it was built with Claude Code and lists known limits.
 - Andrew reviews and merges every change. Small and done beats big. New ideas go in NEXT.md.
 
 ## Workflow
